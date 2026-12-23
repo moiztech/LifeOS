@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "627351276032",
+    "project_id": "lifeos-4a55a",
+    "storage_bucket": "lifeos-4a55a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:627351276032:android:bca7f3ab3698f6fac2a6e5",
+        "android_client_info": {
+          "package_name": "com.lifeos.lifeos"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "627351276032-83p4jiai5unpa7b4i1hnftvgo1gcm7th.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.lifeos.lifeos",
+            "certificate_hash": "02178d1db3395edb9130c1b5ef3b8247309f87f9"
+          }
+        },
+        {
+          "client_id": "627351276032-5ltllq31aotos2i8h5gv45pglo72p1v7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBI6JiSFDxBVr80vATGLrY2ETQbBogBC08"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "627351276032-5ltllq31aotos2i8h5gv45pglo72p1v7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "627351276032-atkg1ujq053jtq6c2u5jn8du8f477iug.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.lifeos.lifeos"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
